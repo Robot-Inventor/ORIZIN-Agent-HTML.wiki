@@ -1,4 +1,4 @@
-![ロゴ](https://raw.githubusercontent.com/Robot-Inventor/ORIZIN-Agent-HTML/master/resource/image/landscape_logo2.svg?sanitize=true)
+![ロゴ](landscape_logo2.svg)
 ORIZIN Agent HTMLは、会話を目的としたルールベースのAIアシスタントです。
 - [Home](https://github.com/Robot-Inventor/ORIZIN-Agent-HTML/wiki/)
 - [動作環境](https://github.com/Robot-Inventor/ORIZIN-Agent-HTML/wiki/動作環境/)
