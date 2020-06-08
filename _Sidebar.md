@@ -5,6 +5,7 @@ ORIZIN Agent HTMLは、会話を目的としたルールベースのAIアシス�
 - [使い方](https://github.com/Robot-Inventor/ORIZIN-Agent-HTML/wiki/使い方/)
 - [最新のバージョンに更新する](https://github.com/Robot-Inventor/ORIZIN-Agent-HTML/wiki/最新のバージョンに更新する/)
 - [.otfdファイルについて](https://github.com/Robot-Inventor/ORIZIN-Agent-HTML/wiki/.otfdファイルについて/)
+- [Windowsでアプリのように使う方法](https://github.com/Robot-Inventor/ORIZIN-Agent-HTML/wiki/windowsでアプリのように使う方法/)
 
 <details>
     <summary>技術仕様</summary>
