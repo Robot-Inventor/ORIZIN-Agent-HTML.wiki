@@ -26,8 +26,18 @@ C:\Users\user_name\AppData\Local\Programs\Python\Python38\python.exe C:\Users\us
 
 分かりやすく書くと，まずORIZIN Agent HTMLを保存しているフォルダーを開き，その中のresourceフォルダー→imageフォルダー→faviconフォルダーと移動します。すると，faviconフォルダー内にfavicon.icoがあるため，それを選択して下さい。
 
+※v3.3.98.4dev-Crane以降では，favicon.icoはfaviconフォルダー内ではなくimageフォルダー内に直接入っています。
+
+↓v3.3.98.4dev-Crane以前の場合
+
 ```
 C:\Users\user_name\Documents\ORIZIN-Agent-HTML\resource\image\favicon\favicon.ico
+```
+
+↓v3.3.98.4dev-Crane以降の場合
+
+```
+C:\Users\user_name\Documents\ORIZIN-Agent-HTML\resource\image\favicon.ico
 ```
 
 「OK」を押してアイコンの設定ウィンドウを閉じ，ショートカットのプロパティの設定画面の「適用」をクリックしてから「OK」で閉じます。
