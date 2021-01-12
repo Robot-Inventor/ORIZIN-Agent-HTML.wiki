@@ -1,6 +1,6 @@
 # ORIZIN Agent HTML Wiki
 
-![ロゴ](landscape_logo2.svg)
+![ロゴ](images/landscape_logo2.svg)
 
 ORIZIN Agent HTMLは、会話を目的としたルールベースのAIアシスタントです。
 

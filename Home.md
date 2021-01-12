@@ -1,6 +1,6 @@
 # ORIZIN Agent HTML
 
-![ロゴ](landscape_logo2.svg)
+![ロゴ](images/landscape_logo2.svg)
 
 ORIZIN Agentは、GitHub上でMITライセンスの下に公開されているオープンソースのAIアシスタントです。日本語での会話を行うことができます。ルールベースを採用しているため、Raspberry Pi等の低スペックのマシン上でも高速で動作します。
 
