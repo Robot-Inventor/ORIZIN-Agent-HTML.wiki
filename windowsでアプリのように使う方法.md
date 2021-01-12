@@ -6,11 +6,9 @@ WindowsでORIZIN Agent HTMLをアプリのように使うには、以下のよ�
 
 ORIZIN Agent HTMLを保存しているフォルダーを開き、orizin_agent.pyを選択して右クリックし、「ショートカットの作成」からショートカットを作成します。
 
-作成したショートカットを好きな名前に変更し、好きな場所に移動させてください。タスクバーへの追加をしない場合はここまでの操作で十分です。しかし、タスクバーに追加したい場合は以降の操作を行う必要があります。また、以降の操作はタスクバーでは行えないため、すべての操作を完了してからタスクバーに追加してください。
-
 ## 2. リンク先を変更する
 
-「1. ショートカットを作成する」で作成したショートカットを右クリックし、「プロパティ」を開きます。
+作成したショートカットを右クリックし、「プロパティ」を開きます。
 
 「リンク先」の項目に入力されている内容の前に、python3のexeファイルの絶対パスを入力します。もともと入力されていた内容とpython3のexeファイルのパスとの間は、必ず半角スペース1つを入力してください。
 
@@ -20,29 +18,13 @@ ORIZIN Agent HTMLを保存しているフォルダーを開き、orizin_agent.py
 C:\Users\user_name\AppData\Local\Programs\Python\Python38\python.exe C:\Users\user_name\Documents\ORIZIN-Agent-HTML\orizin_agent.py
 ```
 
-デスクトップに追加した場合のマウスホバー時に説明を表示したい場合は「コメント」の項目に入力してください。
+デスクトップに追加した際、マウスホバーで説明を表示したい場合は「コメント」の項目に入力してください。
 
 ## 3. アイコンを変更する
 
 ショートカットのプロパティの設定画面下部中央の「アイコンの変更」をクリックします。
 
-表示されたウィンドウの「参照」をクリックし、以下を選択します。ただし、「2. リンク先を変更する」と同様に、user_nameには実際のユーザー名が入りますし、ORIZIN Agent HTMLの保存場所によって下記の内容は変わります。あくまで一例と考えてください。
-
-分かりやすく書くと、まずORIZIN Agent HTMLを保存しているフォルダーを開き、その中のresourceフォルダー→imageフォルダー→faviconフォルダーと移動します。すると、faviconフォルダー内にfavicon.icoがあるため、それを選択してください。
-
-※v3.3.98.4dev-Crane以降では、favicon.icoはfaviconフォルダー内ではなくimageフォルダー内に直接入っています。
-
-↓v3.3.98.4dev-Crane以前の場合
-
-```text
-C:\Users\user_name\Documents\ORIZIN-Agent-HTML\resource\image\favicon\favicon.ico
-```
-
-↓v3.3.98.4dev-Crane以降の場合
-
-```text
-C:\Users\user_name\Documents\ORIZIN-Agent-HTML\resource\image\favicon.ico
-```
+表示されたウィンドウの「参照」をクリックし、ORIZIN Agent HTMLのアイコンを選択してください。アイコンは`resource/image/favicon.ico`です。
 
 「OK」を押してアイコンの設定ウィンドウを閉じ、ショートカットのプロパティの設定画面の「適用」をクリックしてから「OK」で閉じます。
 
