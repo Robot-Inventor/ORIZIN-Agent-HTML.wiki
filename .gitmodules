@@ -1,0 +1,3 @@
+[submodule "style-guideline-ja"]
+	path = style-guideline-ja
+	url = https://github.com/Robot-Inventor/style-guideline-ja.git

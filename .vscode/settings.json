@@ -1,0 +1,7 @@
+{
+    "textlint.run": "onType",
+    "textlint.configPath": "style-guideline-ja/preset/.textlintrc",
+    "prh.configFiles": [
+        "style-guideline-ja/preset/prh.yml"
+    ]
+}
